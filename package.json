@@ -37,7 +37,8 @@
     "README.ru.md",
     "CHANGELOG.md",
     "icon.svg",
-    "docs"
+    "docs",
+    "scripts"
   ],
   "scripts": {
     "validate": "node scripts/validate-index.mjs"
