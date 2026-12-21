@@ -44,7 +44,7 @@
         "en": "Synthesized chimes when a chat needs your answer, starts working, finishes, fails or is stopped; sidebar markers, a collapsed-sidebar status lamp, and a sound settings panel with volume and a timbre per event.",
         "ru": "Синтезируемые звуки, когда чату нужен ваш ответ, он начал работу, завершился, упал с ошибкой или был остановлен; маркеры в списке, лампочка на свёрнутой панели и настройки громкости и тембра для каждого события."
       },
-      "icon": "https://raw.githubusercontent.com/fedorka812/dsh-chat-sounds/12a0a62ac154d069e038c771618c14baf7d20f1d/icon.svg",
+      "icon": "https://raw.githubusercontent.com/fedorka812/dsh-chat-sounds/ddc94ba2d81df6ffa1d88d5240ddaf7eb832d8ba/icon.svg",
       "author": "fedorka812",
       "homepage": "https://github.com/fedorka812/dsh-chat-sounds",
       "repository": {
@@ -72,7 +72,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/fedorka812/dsh-chat-sounds",
-            "commit": "12a0a62ac154d069e038c771618c14baf7d20f1d"
+            "commit": "ddc94ba2d81df6ffa1d88d5240ddaf7eb832d8ba"
           },
           "engines": {
             "dsh": "^0.3.0-rc.4"
