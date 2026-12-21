@@ -64,8 +64,8 @@ else {
   const listed = ours.versions?.some(version => version.version === manifest.version);
   if (!listed) fail(`index.json does not list version ${manifest.version}`);
   const directory = path.dirname(fileURLToPath(import.meta.url));
-  if (ours.icon !== undefined) {
-    const iconPath = ours.icon.startsWith('data:') ? undefined : path.resolve(directory, ours.icon);
+  if (ours.icon !== undefined && !/^(?:data:|https?:)/.test(ours.icon)) {
+    const iconPath = path.resolve(directory, ours.icon);
     if (iconPath !== undefined && !fs.existsSync(iconPath)) fail(`icon file is missing: ${ours.icon}`);
   }
 }

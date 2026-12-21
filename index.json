@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH Chat sounds",
+    "ru": "DSH Chat sounds"
+  },
+  "description": {
+    "en": "Sounds, sidebar markers and a status lamp for DSH chats",
+    "ru": "Звуки, маркеры в списке и лампочка состояния для чатов DSH"
+  },
+  "metadata": {
+    "categories": {
+      "ui": {
+        "title": {
+          "en": "Interface",
+          "ru": "Интерфейс"
+        }
+      },
+      "notifications": {
+        "title": {
+          "en": "Notifications",
+          "ru": "Уведомления"
+        }
+      }
+    },
+    "labels": {
+      "community": {
+        "title": {
+          "en": "Community",
+          "ru": "Сообщество"
+        }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-chat-sounds",
+      "title": {
+        "en": "Chat sounds",
+        "ru": "Звуки чата"
+      },
+      "description": {
+        "en": "Synthesized chimes when a chat needs your answer, starts working, finishes, fails or is stopped; sidebar markers, a collapsed-sidebar status lamp, and a sound settings panel with volume and a timbre per event.",
+        "ru": "Синтезируемые звуки, когда чату нужен ваш ответ, он начал работу, завершился, упал с ошибкой или был остановлен; маркеры в списке, лампочка на свёрнутой панели и настройки громкости и тембра для каждого события."
+      },
+      "icon": "https://raw.githubusercontent.com/fedorka812/dsh-chat-sounds/12a0a62ac154d069e038c771618c14baf7d20f1d/icon.svg",
+      "author": "fedorka812",
+      "homepage": "https://github.com/fedorka812/dsh-chat-sounds",
+      "repository": {
+        "url": "https://github.com/fedorka812/dsh-chat-sounds"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "chat-sounds",
+          "notifications",
+          "ui",
+          "sound",
+          "accessibility"
+        ],
+        "labels": [
+          "community"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.3.1",
+          "publishTimestamp": 1797822300,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/fedorka812/dsh-chat-sounds",
+            "commit": "12a0a62ac154d069e038c771618c14baf7d20f1d"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        }
+      ]
+    }
+  ]
+}
