@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chat sounds",
+    "description": "Plays a chime when any chat needs your answer, starts working, finishes, fails, or is stopped, and marks those chats in the sidebar. A lamp on the collapsed sidebar toggle shows the most important state. Click the speaker button in the composer to mute; right-click it for volume and a sound per event."
+  }
+}
